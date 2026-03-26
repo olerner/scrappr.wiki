@@ -12,11 +12,11 @@ All accounts use the same password (shared separately).
 
 | Account | Persona | Behavior |
 |---|---|---|
-| testuser1@scrappr.dev | Active lister | Creates 1-2 listings per session with varied categories and photos |
-| testuser2@scrappr.dev | Casual lister | Creates a listing, sometimes edits it after |
-| testuser3@scrappr.dev | Active hauler | Browses /haul, looks at available listings |
-| testuser4@scrappr.dev | Casual hauler | Occasionally browses /haul |
-| testuser5@scrappr.dev | Both | Lists scrap AND browses as a hauler |
+| testuser1@scrappr.trevor.fail | Active lister | Creates 1-2 listings per session with varied categories and photos |
+| testuser2@scrappr.trevor.fail | Casual lister | Creates a listing, sometimes edits it after |
+| testuser3@scrappr.trevor.fail | Active hauler | Browses /haul, looks at available listings |
+| testuser4@scrappr.trevor.fail | Casual hauler | Occasionally browses /haul |
+| testuser5@scrappr.trevor.fail | Both | Lists scrap AND browses as a hauler |
 
 ### App Structure
 
