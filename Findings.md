@@ -98,7 +98,45 @@ _(pending — QA rerun in progress)_
 
 ## UX Findings
 
-_(pending — UX rerun in progress)_
+### UX-001: Google Places API Key Missing in Production
+- **Status:** 🆕 new
+- **Severity:** Critical
+- **Found:** 2026-03-26
+- **Details:** `VITE_GOOGLE_PLACES_API_KEY` not set after `.env.production` was deleted in security PR #34. Autocomplete returns 403, save button stays disabled — listing creation is completely broken. Requires deployment config fix (not code).
+
+### UX-002: Header Shows "Log In" When Already Signed In
+- **Status:** 🆕 new
+- **Severity:** Critical
+- **Found:** 2026-03-26
+- **PR:** [#42](https://github.com/olerner/scrappr/pull/42)
+- **Details:** `Header` and `ScrappeeDashboard` each called `useAuth()` independently; after sign-in only the dashboard instance updated. Fixed via `AuthContext` + `AuthProvider`.
+
+### UX-003: No Visible Edit Affordance on Listing Cards
+- **Status:** 🆕 new
+- **Severity:** Major
+- **Found:** 2026-03-26
+- **PR:** [#42](https://github.com/olerner/scrappr/pull/42)
+- **Details:** Only a trash icon shown on cards; the card body is clickable to edit but nothing signals this. Fixed by adding a pencil icon button.
+
+### UX-004: `/haul` Requires Auth but Landing Page Doesn't Indicate This
+- **Status:** 🆕 new
+- **Severity:** Minor
+- **Found:** 2026-03-26
+
+### UX-005: Category Filter Missing "Mixed" and "Lawnmowers"
+- **Status:** 🆕 new
+- **Severity:** Minor
+- **Found:** 2026-03-26
+
+### UX-006: Delete Confirmation Relies on Title Tooltip (Not Mobile-Friendly)
+- **Status:** 🆕 new
+- **Severity:** Minor
+- **Found:** 2026-03-26
+
+### UX-007: Stale Copyright Year (2023)
+- **Status:** 🆕 new
+- **Severity:** Minor
+- **Found:** 2026-03-26
 
 ---
 
