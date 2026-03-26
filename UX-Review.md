@@ -2,7 +2,7 @@
 
 Prompt for UX-focused review using Playwright. Based on [Nielsen's 10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), adapted for Scrappr. Last updated 2026-03-25.
 
-> **⚠️ Before reporting findings:** Check the [Findings Tracker](https://github.com/olerner/scrappr/wiki/Findings) wiki page. Skip any finding already listed there as **fixed**, **dismissed**, or **acknowledged**. Only report genuinely new issues. Add any new findings you discover to the Findings page with status 🆕 **new**.
+> **⚠️ Findings workflow:** Do NOT create PRs for fixes. Instead, open GitHub issues on `olerner/scrappr` with labels `ux` + severity (`critical`, `high`, `medium`, `minor`). Before opening an issue, search existing issues (both open AND closed) to avoid duplicates. If an issue was already filed or closed, skip it.
 
 ## Scrappr UX Review
 
