@@ -1,6 +1,6 @@
 # Business Rules
 
-Product decisions for the MVP. Last updated 2026-03-25.
+Product decisions for the MVP. Last updated 2026-03-26.
 
 ## User Roles
 
@@ -31,8 +31,8 @@ No "en route" or "interested" states for MVP.
 | Rule | Decision |
 |---|---|
 | First-come-first-served | Yes — no lister approval step |
-| Multiple active claims per hauler | Yes — cap TBD |
-| Claim expiry | Yes — auto-releases back to "available" (duration TBD) |
+| Multiple active claims per hauler | Yes — no cap |
+| Claim expiry | Yes — auto-releases back to "available" after 2 hours |
 | Hauler can cancel own claim | Yes |
 | Hauler can re-claim after abandoning | Yes |
 | Lister can reject/cancel a claim | Not for MVP |
@@ -43,8 +43,8 @@ No "en route" or "interested" states for MVP.
 | Rule | Decision |
 |---|---|
 | Edit listing while available | Yes |
-| Edit listing after claimed | Yes, but hauler must be notified (blocked until notifications exist) |
-| Delete listing after claimed | Yes, but hauler must be notified (blocked until notifications exist) |
+| Edit listing after claimed | No — only available listings can be edited |
+| Delete listing after claimed | No — only available listings can be deleted |
 | Limit on active listings per lister | No limit |
 | Quiet period before listing goes live | No |
 
@@ -62,9 +62,7 @@ No "en route" or "interested" states for MVP.
 - Haulers see general area only (map pin, no street address) for available listings
 - Full address revealed once the hauler claims the listing
 
-## Open Questions
+## Resolved Questions
 
-These need answers before building the claim system:
-
-- [ ] **Claim cap** — How many active claims can a hauler have at once?
-- [ ] **Claim expiry duration** — How long before an uncompleted claim auto-releases? (1 hour? 24 hours? End of day?)
+- **Claim cap** — No cap. Haulers can have unlimited active claims.
+- **Claim expiry duration** — 2 hours. Hauler gets a warning email before expiry. Both parties notified when it expires.
