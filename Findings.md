@@ -36,10 +36,11 @@ This page tracks all findings from automated QA, UX, and security reviews. Agent
 - **Details:** S3 bucket for listing photos has no access restrictions. Should use CloudFront + OAC instead of public access.
 
 ### SEC-004: Presigned URLs Missing File Size Limits
-- **Status:** 🆕 new
+- **Status:** ✅ fixed
 - **Severity:** Medium
 - **Found:** 2026-03-26
 - **Details:** Presigned upload URLs don't enforce file size limits.
+- **Note:** Second review confirmed presigned URLs now have size+type limits. Marking fixed.
 
 ### SEC-005: Google OAuth Secret Uses `unsafePlainText`
 - **Status:** 🆕 new
@@ -58,6 +59,34 @@ This page tracks all findings from automated QA, UX, and security reviews. Agent
 - **Severity:** Low
 - **Found:** 2026-03-26
 - **Details:** Access logging should be enabled for audit trail.
+
+### SEC-008: Email HTML Injection via `photoUrl`
+- **Status:** 🆕 new
+- **Severity:** High
+- **Found:** 2026-03-26
+- **PR:** [#41](https://github.com/olerner/scrappr/pull/41)
+- **Details:** `email.mjs` embedded `listing.photoUrl` raw into `<img src="">` — a malicious user could inject HTML attributes/tags into transactional emails. PR #41 adds `sanitizePhotoUrl()` and html-escapes all fields.
+
+### SEC-009: `photoUrl` Not Validated on Write
+- **Status:** 🆕 new
+- **Severity:** High
+- **Found:** 2026-03-26
+- **PR:** [#41](https://github.com/olerner/scrappr/pull/41)
+- **Details:** `sanitizeListing()` passed `photoUrl` through `...rest` without sanitization. PR #41 adds validation via `sanitizePhotoUrl()`.
+
+### SEC-010: `/errors` Endpoint No Input Validation
+- **Status:** 🆕 new
+- **Severity:** Medium
+- **Found:** 2026-03-26
+- **PR:** [#41](https://github.com/olerner/scrappr/pull/41)
+- **Details:** Unauthenticated endpoint with no body size or field length limits → CloudWatch log flooding risk. PR #41 adds 64kb body cap and 2000-char field truncation.
+
+### SEC-011: Address Fields Not Sanitized
+- **Status:** 🆕 new
+- **Severity:** Medium
+- **Found:** 2026-03-26
+- **PR:** [#41](https://github.com/olerner/scrappr/pull/41)
+- **Details:** `label`/`address` written to DynamoDB without `escapeHtml()`. PR #41 adds `sanitizeAddress()` on write.
 
 ---
 
