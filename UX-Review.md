@@ -76,9 +76,22 @@ For every screen and interaction, consider these questions. You don't need to an
 - Is the landing page clear about what this app does and who it's for?
 - Are there any points where a tooltip, hint, or example would save confusion?
 
+### Exploration
+
+Don't limit yourself to the scripted flows below. Explore freely — click around like a real user who doesn't read instructions. The scripts are a starting point, but some of the best UX findings come from wandering:
+
+- Navigate to pages out of order, use the back button, refresh mid-flow
+- Resize the browser to odd widths, not just the standard mobile breakpoint
+- Click things twice, click while things are loading, scroll past content to see if the layout holds
+- Leave fields blank and try to proceed — what happens?
+- Switch between lister and hauler flows mid-session without signing out
+- Try to use the app the "wrong" way — whatever that means to you
+
+If something feels off — confusing labels, awkward timing, a moment of hesitation — that's a finding even if it's not technically broken.
+
 ### Flows to Review
 
-Walk through each of these as if you've never used the app before.
+Walk through each of these as if you've never used the app before. Then go off-script and explore on your own.
 
 #### A. First-time lister experience
 1. Land on `/` — is it immediately clear what this app is for?

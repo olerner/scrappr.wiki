@@ -27,9 +27,26 @@ All accounts use the same password (shared separately).
 - `/haul` — Hauler dashboard: browse available listings (currently mock data)
 - Auth is email/password via Cognito hosted UI
 
+### Testing Philosophy
+
+Don't just follow the scripts below — be aggressive. The goal is to break the app in ways a normal test plan wouldn't cover. Think like a user who's confused, impatient, or actively trying to cause problems. Go off-script. Invent your own paths. If you notice something weird, pull on that thread.
+
+Some ideas to get creative:
+
+- Submit forms with missing fields, special characters, SQL injection strings, extremely long input, emoji, HTML tags
+- Rapid-fire actions — claim and unclaim repeatedly, create and delete in quick succession, double-submit forms
+- Open multiple tabs and do conflicting actions (claim the same listing in two tabs, edit while someone else claims)
+- Hit the API directly — try to claim your own listing, edit someone else's, access endpoints without auth
+- Test auth edge cases — expired sessions, logging out mid-action, switching accounts
+- Try to get the app into impossible states — manipulate URLs, visit `/listing/nonexistent`, bookmark a page and come back after the data is gone
+- Use the back button aggressively, refresh mid-flow, navigate to pages out of order
+- Check the console for errors, warnings, and failed network requests even when the UI looks fine
+
+Don't just verify that things work — verify that things fail gracefully.
+
 ### Session Flow
 
-For each session, pick 1-2 personas and run their scenarios:
+For each session, pick 1-2 personas and run their scenarios. But also: go off-script. The scenarios below are a starting point, not a boundary.
 
 #### Lister Scenarios
 
@@ -85,6 +102,10 @@ After each session, report:
 3. **What broke** — errors, unexpected behavior, UI glitches
 4. **Screenshots** — capture any bugs or interesting states
 5. **UX observations** — anything confusing, slow, or awkward
+
+### Seed Data
+
+Create listings across multiple scrap types (Copper, Aluminum, Cans, Appliances, Brass, Steel, Electronics, Mixed, Lawnmowers) so that filtering, sorting, and the dashboard reflect realistic usage. Don't test with only one type — type-specific behavior (filters, icons, estimated values) needs coverage.
 
 ### Important Notes
 
