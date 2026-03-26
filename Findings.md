@@ -92,7 +92,30 @@ This page tracks all findings from automated QA, UX, and security reviews. Agent
 
 ## QA Findings
 
-_(pending — QA rerun in progress)_
+### QA-001: Stale Header Auth State After Email Sign-In
+- **Status:** 🆕 new
+- **Severity:** Critical
+- **Found:** 2026-03-26
+- **PR:** [#44](https://github.com/olerner/scrappr/pull/44)
+- **Details:** `useAuth()` called independently per component — Header's `isAuthenticated` never updated after sign-in in ScrappeeDashboard. Fixed with shared `AuthContext`. (Same root cause as UX-002.)
+
+### QA-002: Zip Code 55416 in `ALLOWED_ZIPS` — Intentional?
+- **Status:** 🆕 new
+- **Severity:** Medium
+- **Found:** 2026-03-26
+- **Details:** `types.ts` allows both 55426 and 55416, but wiki QA spec says only 55426 is served. Either service area expanded or it's a mistake.
+
+### QA-003: Broken S3 Photo URLs (404s)
+- **Status:** 🆕 new
+- **Severity:** Medium
+- **Found:** 2026-03-26
+- **Details:** Multiple listing images return 404 from S3. DB records point to deleted/missing objects.
+
+### QA-004: Test Data Accumulation
+- **Status:** 🆕 new
+- **Severity:** Minor
+- **Found:** 2026-03-26
+- **Details:** `test@scrappr.dev` has 30+ identical "Test copper pipe" listings from automated test runs with no cleanup mechanism.
 
 ---
 
