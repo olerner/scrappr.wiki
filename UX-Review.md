@@ -15,16 +15,7 @@ For each flow, evaluate against the criteria below. Take screenshots of anything
 
 ### Test Accounts
 
-All accounts use the same password, stored in AWS SSM Parameter Store at `/scrappr/test/password` (SecureString). Retrieve it with:
-```bash
-aws ssm get-parameter --name /scrappr/test/password --with-decryption --query Parameter.Value --output text
-```
-
-| Account | Use for |
-|---|---|
-| testuser1@scrappr.dev | Lister flows |
-| testuser3@scrappr.dev | Hauler flows |
-| testuser5@scrappr.dev | Both sides |
+See [[Test Accounts]] for credentials and persona details.
 
 ### Evaluation Criteria
 
