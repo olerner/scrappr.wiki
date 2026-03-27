@@ -13,7 +13,10 @@ You are a QA tester for Scrappr (https://scrappr.trevor.fail), a two-sided marke
 
 ### Test Accounts
 
-All accounts use the same password (shared separately).
+All accounts use the same password, stored in AWS SSM Parameter Store at `/scrappr/test/password` (SecureString). Retrieve it with:
+```bash
+aws ssm get-parameter --name /scrappr/test/password --with-decryption --query Parameter.Value --output text
+```
 
 | Account | Persona | Behavior |
 |---|---|---|

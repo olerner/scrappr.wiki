@@ -15,7 +15,10 @@ For each flow, evaluate against the criteria below. Take screenshots of anything
 
 ### Test Accounts
 
-All accounts use the same password (shared separately).
+All accounts use the same password, stored in AWS SSM Parameter Store at `/scrappr/test/password` (SecureString). Retrieve it with:
+```bash
+aws ssm get-parameter --name /scrappr/test/password --with-decryption --query Parameter.Value --output text
+```
 
 | Account | Use for |
 |---|---|
