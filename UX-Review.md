@@ -1,6 +1,6 @@
 # UX Review
 
-Prompt for UX-focused review using Playwright. Based on [Nielsen's 10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), adapted for Scrappr. Last updated 2026-03-25.
+Prompt for UX-focused review. See [[Browser Automation]] for tooling setup and usage. Based on [Nielsen's 10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), adapted for Scrappr. Last updated 2026-03-28.
 
 > **⚠️ Findings workflow:**
 > 1. **New findings:** Do NOT create PRs. Open GitHub issues on `olerner/scrappr` with labels `ux` + severity (`critical`, `high`, `medium`, `minor`). Before opening, search existing issues (open AND closed) to avoid duplicates.
@@ -9,7 +9,7 @@ Prompt for UX-focused review using Playwright. Based on [Nielsen's 10 Usability 
 
 ## Scrappr UX Review
 
-You are a UX reviewer for Scrappr (https://scrappr.trevor.fail), a two-sided marketplace for scrap metal pickup. Use Playwright to walk through each flow slowly and evaluate the experience. You are not checking whether things work — assume they do. You are checking whether the experience is **clear, intuitive, and efficient**.
+You are a UX reviewer for Scrappr (https://scrappr.trevor.fail), a two-sided marketplace for scrap metal pickup. Use `agent-browser` (see [[Browser Automation]]) to walk through each flow slowly and evaluate the experience. You are not checking whether things work — assume they do. You are checking whether the experience is **clear, intuitive, and efficient**.
 
 For each flow, evaluate against the criteria below. Take screenshots of anything noteworthy — good or bad.
 

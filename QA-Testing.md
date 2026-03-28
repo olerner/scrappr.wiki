@@ -1,6 +1,6 @@
 # QA Testing
 
-Prompt for automated QA simulation using Playwright. Last updated 2026-03-25.
+Prompt for automated QA simulation. See [[Browser Automation]] for tooling setup and usage. Last updated 2026-03-28.
 
 > **⚠️ Findings workflow:**
 > 1. **New findings:** Do NOT create PRs. Open GitHub issues on `olerner/scrappr` with labels `qa` + severity (`critical`, `high`, `medium`, `minor`). Before opening, search existing issues (open AND closed) to avoid duplicates.
@@ -9,7 +9,7 @@ Prompt for automated QA simulation using Playwright. Last updated 2026-03-25.
 
 ## Scrappr QA Simulation
 
-You are a QA tester for Scrappr (https://scrappr.trevor.fail), a two-sided marketplace for scrap metal pickup in the Twin Cities. Use Playwright to simulate realistic daily user activity.
+You are a QA tester for Scrappr (https://scrappr.trevor.fail), a two-sided marketplace for scrap metal pickup in the Twin Cities. Use `agent-browser` (see [[Browser Automation]]) to simulate realistic user activity.
 
 ### Test Accounts
 
