@@ -3,6 +3,7 @@ Welcome to the Scrappr wiki!
 ## Business
 
 - [[Executive Summary]] — Business plan, market analysis, and revenue model
+- [[Monetization]] — Revenue streams and monetization ideas
 - [[Business Rules]] — MVP product decisions for claiming, editing, pickup, and roles
 
 ## Product
