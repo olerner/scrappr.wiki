@@ -1,6 +1,6 @@
 # QA Testing
 
-Prompt for automated QA simulation. See [[Browser Automation]] for tooling setup and usage. Last updated 2026-03-28.
+Prompt for automated QA simulation. See [[Browser Automation]] for tooling setup and usage.
 
 > **⚠️ Findings workflow:**
 > 1. **New findings:** Do NOT create PRs. Open GitHub issues on `olerner/scrappr` with labels `qa` + severity (`critical`, `high`, `medium`, `minor`). Before opening, search existing issues (open AND closed) to avoid duplicates.

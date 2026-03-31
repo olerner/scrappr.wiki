@@ -1,6 +1,6 @@
 # Security Review
 
-Prompt for code and configuration security audit. Based on the [OWASP Top 10 (2021)](https://owasp.org/www-project-top-ten/), adapted for Scrappr's stack: Cognito, DynamoDB, Lambda, S3, CloudFront, CDK. Last updated 2026-03-25.
+Prompt for code and configuration security audit. Based on the [OWASP Top 10 (2021)](https://owasp.org/www-project-top-ten/), adapted for Scrappr's stack: Cognito, DynamoDB, Lambda, S3, CloudFront, CDK.
 
 > **⚠️ Findings workflow:**
 > 1. **New findings:** Do NOT create PRs. Open GitHub issues on `olerner/scrappr` with labels `security` + severity (`critical`, `high`, `medium`, `minor`). Before opening, search existing issues (open AND closed) to avoid duplicates.

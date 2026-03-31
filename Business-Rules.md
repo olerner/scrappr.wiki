@@ -1,6 +1,6 @@
 # Business Rules
 
-Product decisions for the MVP. Last updated 2026-03-26.
+Product decisions for the MVP.
 
 ## User Roles
 

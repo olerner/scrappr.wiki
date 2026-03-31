@@ -1,6 +1,6 @@
 # MVP Buildout
 
-Everything a user can do in the app as of 2026-03-30.
+Features and product decisions for the MVP.
 
 ## Listing Scrap
 

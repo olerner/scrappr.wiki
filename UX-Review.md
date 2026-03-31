@@ -1,6 +1,6 @@
 # UX Review
 
-Prompt for UX-focused review. See [[Browser Automation]] for tooling setup and usage. Based on [Nielsen's 10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), adapted for Scrappr. Last updated 2026-03-28.
+Prompt for UX-focused review. See [[Browser Automation]] for tooling setup and usage. Based on [Nielsen's 10 Usability Heuristics](https://www.nngroup.com/articles/ten-usability-heuristics/), adapted for Scrappr.
 
 > **⚠️ Findings workflow:**
 > 1. **New findings:** Do NOT create PRs. Open GitHub issues on `olerner/scrappr` with labels `ux` + severity (`critical`, `high`, `medium`, `minor`). Before opening, search existing issues (open AND closed) to avoid duplicates.
