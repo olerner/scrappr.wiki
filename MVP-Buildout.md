@@ -67,3 +67,23 @@ Haulers receive an email when:
 
 - Available listings show only a general area on the map — no street address
 - The full address is only revealed to the hauler after they claim the listing
+
+## Known Limitations
+
+- **Someone grabs the scrap before the hauler arrives** — If a neighbor or passerby takes the scrap off the curb before the claimed hauler gets there, the app can't prevent that. The lister can delete the listing if they know it's gone. If the hauler shows up and it's not there, they release the claim — no penalty. No compensation or dispute system for MVP.
+
+## Open Questions
+
+- **Are photos required or optional?** — The listing form accepts a photo but it's not settled whether at least one should be required. Listings without photos get dramatically less engagement on every marketplace. Leaning toward requiring at least 1.
+
+## Post-MVP Features
+
+These came up during product discussion and are explicitly deferred:
+
+| Feature | Notes |
+|---|---|
+| Share post | Low effort to add a "copy link" button later since listings already have URLs. Could be a growth lever (Facebook Marketplace, Nextdoor, etc.) |
+| Ratings/reviews | Scrappees rating scrapprs. Need volume before ratings are meaningful. |
+| Scrappr phone number on profile | All communication is currently implicit (claim → address → go). Adding contact info opens moderation/spam concerns. If pickup coordination becomes a pain point, revisit with in-app messaging first. |
+| Route optimization | Show haulers a suggested pickup route across active claims. Could integrate Google Directions API. |
+| Show nearest scrap yards to scrappees | Could let scrappees self-serve (drive it to the yard). Philosophically tricky — the value prop is "you don't have to deal with it." Worth discussing as a post-MVP experiment. |
