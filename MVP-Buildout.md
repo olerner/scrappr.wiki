@@ -76,6 +76,7 @@ Haulers receive an email when:
 ## Open Questions
 
 - **Are photos required or optional?** — The listing form accepts a photo but it's not settled whether at least one should be required. Listings without photos get dramatically less engagement on every marketplace. Leaning toward requiring at least 1.
+- **Test photo upload on phone** — Need to verify the photo upload flow works well on mobile devices (camera capture, gallery pick, file size handling).
 
 ## Post-MVP Features
 
@@ -83,7 +84,13 @@ These came up during product discussion and are explicitly deferred:
 
 | Feature | Notes |
 |---|---|
-| Share post | Low effort to add a "copy link" button later since listings already have URLs. Could be a growth lever (Facebook Marketplace, Nextdoor, etc.) |
+| Share listing | Low effort to add a "copy link" button later since listings already have URLs. Could be a growth lever (Facebook Marketplace, Nextdoor, etc.) |
+| GPS pin instead of address | Let scrappees drop a pin on a map instead of typing an address. Removes friction ("no address needed") and works for curb/alley pickups where a street number doesn't help. |
+| Hauler directory | A public list of haulers who will come get your junk. Scrappees can browse and contact haulers directly, complementing the listing feed. |
+| "Can I scrap this?" QA tool | An in-app tool (or chatbot) where users ask "can I scrap this?" and get an answer — what category it is, whether it's accepted, prep instructions, estimated value. Reduces uncertainty for first-time scrappees. |
+| Material prep guide | Educational content: how to prepare materials for pickup. E.g., strip insulation from copper wire, drain fluids from appliances, crush loose cans, separate ferrous from non-ferrous. |
+| Electronics & tools categories | Expand accepted categories to include electronics and tools — both have scrap value but need special handling guidance. |
+| Power user badges | Gamification for active haulers — badges like "metal stick" (magnetic testing tool), "can crusher," volume milestones. Rewards engagement and builds trust signals for scrappees. |
 | Ratings/reviews | Scrappees rating scrapprs. Need volume before ratings are meaningful. |
 | Route optimization | Show haulers a suggested pickup route across active claims. Could integrate Google Directions API. |
 | Show nearest scrap yards to scrappees | Could let scrappees self-serve (drive it to the yard). Philosophically tricky — the value prop is "you don't have to deal with it." Worth discussing as a post-MVP experiment. |

@@ -62,6 +62,15 @@ No "en route" or "interested" states for MVP.
 - Haulers see general area only (map pin, no street address) for available listings
 - Full address revealed once the hauler claims the listing
 
+## Operations & Legal
+
+| Item | Status | Notes |
+|---|---|---|
+| Terms of Service | TODO | Need to draft and publish TOS before public launch |
+| Support email | TODO | Set up a support/contact email (e.g. support@scrappr.com or similar) |
+| Domain purchase | TODO | Purchase production domain (MN Cup submission may drive timeline) |
+| MN Cup submission | TODO | [Minnesota Cup](https://carlsonschool.umn.edu/mn-cup) startup competition — potential exposure and funding |
+
 ## Resolved Questions
 
 - **Claim cap** — No cap. Haulers can have unlimited active claims.
