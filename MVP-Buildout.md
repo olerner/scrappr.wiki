@@ -13,6 +13,7 @@ Anyone can list scrap metal for free pickup:
 - Enter an address using autocomplete — only St. Louis Park, MN (zips 55426 and 55416) is accepted right now
 - Each category shows an estimated payout range so haulers know what it's worth
 - Certain categories (Appliances, Lawnmowers) prompt a reminder to drain fluids before pickup
+- Optional checkbox to share your phone number with the hauler — only revealed after the listing is claimed (like the address)
 
 ## Managing Listings
 
@@ -84,6 +85,5 @@ These came up during product discussion and are explicitly deferred:
 |---|---|
 | Share post | Low effort to add a "copy link" button later since listings already have URLs. Could be a growth lever (Facebook Marketplace, Nextdoor, etc.) |
 | Ratings/reviews | Scrappees rating scrapprs. Need volume before ratings are meaningful. |
-| Scrappr phone number on profile | All communication is currently implicit (claim → address → go). Adding contact info opens moderation/spam concerns. If pickup coordination becomes a pain point, revisit with in-app messaging first. |
 | Route optimization | Show haulers a suggested pickup route across active claims. Could integrate Google Directions API. |
 | Show nearest scrap yards to scrappees | Could let scrappees self-serve (drive it to the yard). Philosophically tricky — the value prop is "you don't have to deal with it." Worth discussing as a post-MVP experiment. |
